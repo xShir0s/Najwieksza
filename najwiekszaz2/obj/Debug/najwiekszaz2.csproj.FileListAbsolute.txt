@@ -1,0 +1,8 @@
+C:\Users\5m\Desktop\najwiekszaz2\najwiekszaz2\bin\Debug\najwiekszaz2.exe.config
+C:\Users\5m\Desktop\najwiekszaz2\najwiekszaz2\bin\Debug\najwiekszaz2.exe
+C:\Users\5m\Desktop\najwiekszaz2\najwiekszaz2\bin\Debug\najwiekszaz2.pdb
+C:\Users\5m\Desktop\najwiekszaz2\najwiekszaz2\obj\Debug\najwiekszaz2.csproj.AssemblyReference.cache
+C:\Users\5m\Desktop\najwiekszaz2\najwiekszaz2\obj\Debug\najwiekszaz2.csproj.CoreCompileInputs.cache
+C:\Users\5m\Desktop\najwiekszaz2\najwiekszaz2\obj\Debug\najwiekszaz2.exe
+C:\Users\5m\Desktop\najwiekszaz2\najwiekszaz2\obj\Debug\najwiekszaz2.pdb
+C:\Users\5m\Desktop\najwiekszaz2\najwiekszaz2\obj\Debug\najwiekszaz2.exe.config
